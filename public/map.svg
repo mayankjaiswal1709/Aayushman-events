@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="m" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#m)"/>
+  <g opacity="0.35" stroke="rgba(255,255,255,0.45)" stroke-width="2">
+    <path d="M80 220c160 60 280-40 420 30s240 20 360-40 220-30 260 40"/>
+    <path d="M120 520c140-90 240 30 360 10s220-80 340-10 240 80 320 20"/>
+    <path d="M260 140c60 120 0 220 100 300s280 20 360 120"/>
+    <path d="M860 120c-40 140-140 180-120 300s180 120 260 220"/>
+  </g>
+  <g>
+    <circle cx="650" cy="410" r="10" fill="#EC4899"/>
+    <circle cx="650" cy="410" r="24" fill="rgba(236,72,153,0.18)"/>
+    <circle cx="650" cy="410" r="44" fill="rgba(236,72,153,0.10)"/>
+    <path d="M650 380c-28 0-50 22-50 50 0 38 50 100 50 100s50-62 50-100c0-28-22-50-50-50Z" fill="rgba(99,102,241,0.85)"/>
+    <circle cx="650" cy="430" r="16" fill="white" fill-opacity="0.9"/>
+  </g>
+  <text x="72" y="740" fill="rgba(255,255,255,0.7)" font-size="28" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto">
+    Map placeholder — replace with an embedded Google Map later
+  </text>
+</svg>
+
